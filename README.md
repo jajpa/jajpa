@@ -1,4 +1,4 @@
-# Hi there, I'm Joshua Matta 👋
+# Hi there, I'm Joshua 👋
 
 I'm a **Full-Stack & Mobile Software Engineer** passionate about elegant architecture, clean code, and creating products that deliver exceptional user experiences. 
 
